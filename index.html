@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cat Project</title>
+
+  <!--Google Font-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=ADLaM+Display&family=Sora:wght@100..800&display=swap" rel="stylesheet">
+  
+  <!--fontawasome cdn-->
+  <script src="https://kit.fontawesome.com/57d021a4d7.js" crossorigin="anonymous"></script>
+
+<!--DaisyUI Css-->
+<link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+
+  <!--Tailwind CDN-->
+ <link href="https://cdn.jsdelivr.net/npm/daisyui@latest/dist/full.css" rel="stylesheet" type="text/css" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {}
+    </script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            clifford: '#da373d',
+            'white-one': '#FFF9F4',
+            'yellow-one': '#FFDC26',
+            'yellow-two': '#F9DF8A',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .adlam-display{font-family: "ADLaM Display", system-ui;}
+    .sora-display{font-family: "Sora", sans-serif;}
+  </style>
+</head>
+<body class="sora-display">
+  <header class="mb-20">
+    <!--nav ber-->
+  <div class="bg-white-one mb-10 md:mb-14 lg:mb-20">
+    <div class="navbar flex justify-between lg:w-[90%] mx-auto">
+  <div class="navbar-start">
+    <a class="btn btn-ghost lg:text-[26px] md:text-[26px] "><img src="./c1-assets/logo-header.png" alt=""><span>Browse<span class="text-yellow-one">4</span>Pets</span></a>
+  </div>
+  <div class="navbar-center hidden lg:flex">
+    <ul class="menu menu-horizontal px-1">
+      <li><a href="#">Find a pet</a></li>
+      <li><a href="#">Breeds</a></li>
+      <li><a href="#">Contact us</a></li>
+    </ul>
+  </div>
+  <div class="navbar-end hidden md:flex lg:flex">
+    <i class="fa-regular fa-bell mr-4"></i>
+    <i class="fa-solid fa-magnifying-glass mr-4"></i>
+     <a class="btn bg-white-one border border-yellow-one mr-4">Login</a>
+    <a class="btn bg-yellow-one">Register</a>
+  </div>
+  <div class="dropdown lg:hidden">
+     <div class="dropdown dropdown-end">
+      <label tabindex="0" class="btn btn-ghost btn-circle">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none"
+          viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </label>
+       <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 p-2 shadow bg-base-100 rounded-box w-32">
+        <li><a>Find a pet</a></li>
+        <li><a>Breeds</a></li>
+        <li><a>Contact us</a></li>
+        <li><a href="#">Login</a></li>
+        <li><a href="#">Register</a></li>
+      </ul>
+    </div>
+    </div>
+</div>
+  </div>
+
+  <!--hero section-->
+  <div class="relative w-[90%] mx-auto flex flex-col md:flex-col lg:flex-row">
+    <div class="lg:absolute space-y-4 z-10">
+    <h1 class="text-[30px] md:text-[45px] lg:text-[56px] adlam-display leading-tight">Pamper Your Pet,<br> Because They Deserve<br> the Best</h1>
+    <p class="text-[16px] md:text-[20px] lg:text-[20px]">Discover a world of treats, toys, and essentials handpicked for<br> your furry friends. Shop now and make tails wag with joy!</p>
+    <a class="btn bg-yellow-one">Find a pet</a>
+  </div>
+  <div class="-mt-22 md:-mt-22">
+    <img src="./c1-assets/cat-big.png" alt="">
+  </div>
+  </div>
+  </header>
+  <main>
+    <section class="section-one mb-20 w-[95%] md:w-[95%] lg:w-[88%] mx-auto">
+<h3 class="text-[36px] adlam-display mb-10">Browse By Categories</h3>
+
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-9 md:gap-2 lg:gap-8">
+  <!--card one-->
+  <div class=" bg-yellow-two w-44 h-60 flex justify-center items-center rounded-lg">
+<div>
+  <div class="flex justify-center mb-3">
+    <img src="./c1-assets/dog-cartoon.png" alt="dog-cartoon" class="w-20 bg-white p-5 rounded-full"/>
+  </div>
+  <div class=" text-center space-y-1">
+    <h2 class="text-[20px] adlam-display">Dog</h2>
+    <p>3 items</p>
+  </div>
+</div>
+</div>
+<!--card two-->
+  <div class=" bg-yellow-two w-44 h-60 flex justify-center items-center rounded-lg">
+<div>
+  <div class="flex justify-center mb-3">
+    <img src="./c1-assets/fish-cartoon.png" alt="fish-cartoon" class="w-20 bg-white p-5 rounded-full"/>
+  </div>
+  <div class=" text-center space-y-1">
+    <h2 class="text-[20px] adlam-display">Fish</h2>
+    <p>3 items</p>
+  </div>
+</div>
+</div>
+<!--card three-->
+  <div class=" bg-yellow-two w-44 h-60 flex justify-center items-center rounded-lg">
+<div>
+  <div class="flex justify-center mb-3">
+    <img src="./c1-assets/cat-cartoon.png" alt="cat-cartoon" class="w-20 bg-white p-5 rounded-full"/>
+  </div>
+  <div class=" text-center space-y-1">
+    <h2 class="text-[20px] adlam-display">Cat</h2>
+    <p>3 items</p>
+  </div>
+</div>
+</div>
+<!--card four-->
+  <div class=" bg-yellow-two w-44 h-60 flex justify-center items-center rounded-lg">
+<div>
+  <div class="flex justify-center mb-3">
+    <img src="./c1-assets/bird-cartoon.png" alt="bird-cartoon" class="w-20 bg-white p-5 rounded-full"/>
+  </div>
+  <div class=" text-center space-y-1">
+    <h2 class="text-[20px] adlam-display">Birds</h2>
+    <p>3 items</p>
+  </div>
+</div>
+</div>
+<!--card five-->
+  <div class=" bg-yellow-two w-44 h-60 flex justify-center items-center rounded-lg">
+<div>
+  <div class="flex justify-center mb-3">
+    <img src="./c1-assets/mouse-cartoon.png" alt="mouse-cartoon" class="w-20 bg-white p-5 rounded-full"/>
+  </div>
+  <div class=" text-center space-y-1">
+    <h2 class="text-[20px] adlam-display">Small pet</h2>
+    <p>3 items</p>
+  </div>
+</div>
+</div>
+<!--card six-->
+  <div class=" bg-yellow-two w-44 h-60 flex justify-center items-center rounded-lg">
+<div>
+  <div class="flex justify-center mb-3">
+    <img src="./c1-assets/rabbit-cartoon.png" alt="rabbit-cartoon" class="w-20 bg-white p-5 rounded-full"/>
+  </div>
+  <div class=" text-center space-y-1">
+    <h2 class="text-[20px] adlam-display">Rabit</h2>
+    <p>3 items</p>
+  </div>
+</div>
+</div>
+</div>
+    </section>
+
+    <section class="section-two mb-20 md:bg-white-one lg:bg-white-one">
+       <div class="w-[95%] md:w-[90%] lg:w-[88%] mx-auto py-20">
+         <h3 class="text-[36px] adlam-display mb-10">Trending Pet Products</h3>
+
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-24">
+<!--big card-->
+<div class="card bg-yellow-two w-[380px] h-[402px]">
+  <div class="pt-7 px-7">
+    <h2 class="text-[32px] adlam-display mb-4">T-Shirt For Dogs</h2>
+    <p class="text-[16px] mb-3">Discover a world of treats, toys, and essentials handpicked for</p>
+    <button class="bg-white py-2 px-7 rounded-md text-[20px]">Shop Now</button>
+  </div>
+  <div class="flex justify-end relative">
+    <img src="./c1-assets/cute-pet-small.png" alt="cute-pet-small" class="absolute -mt-32"/>
+  </div>
+</div>
+
+<div class="grid lg:col-span-2 grid-cols-2 sm:grid-cols-3 lg:grid-cols-3 gap-8 md:gap-5 lg:gap-5">
+<!--card one-->
+<div class="flex gap-4 bg-white border border-gray-200 w-44 md:w-56 lg:w-56 p-5 rounded-lg">
+  <div class="">
+<img src="./c1-assets/dog-cartoon.png" alt="" class="bg-white-one p-4 rounded-lg">
+</div>
+
+<div>
+  <div class="flex gap-3">
+  <div class="rating">
+  <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400 w-4" aria-label="1 star" checked="checked"/>
+</div>
+<div><p>4.5</p></div>
+</div>
+<h4 class="text-[20px] font-medium">Pet Bed</h4>
+<p class="text-[16px] font-medium">$39.99</p>
+</div>
+</div>
+
+<!--card two-->
+<div class="flex gap-4 bg-white border border-gray-200 w-44 md:w-56 lg:w-56 p-5 rounded-lg">
+  <div class="">
+<img src="./c1-assets/dog-cartoon.png" alt="" class="bg-white-one p-4 rounded-lg">
+</div>
+
+<div>
+  <div class="flex gap-3">
+  <div class="rating">
+  <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400 w-4" aria-label="1 star" checked="checked"/>
+</div>
+<div><p>4.5</p></div>
+</div>
+<h4 class="text-[20px] font-medium">Pet Bed</h4>
+<p class="text-[16px] font-medium">$39.99</p>
+</div>
+</div>
+
+<!--card three-->
+<div class="flex gap-4 bg-white border border-gray-200 w-44 md:w-56 lg:w-56 p-5 rounded-lg">
+  <div class="">
+<img src="./c1-assets/dog-cartoon.png" alt="" class="bg-white-one p-4 rounded-lg">
+</div>
+
+<div>
+  <div class="flex gap-3">
+  <div class="rating">
+  <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400 w-4" aria-label="1 star" checked="checked"/>
+</div>
+<div><p>4.5</p></div>
+</div>
+<h4 class="text-[20px] font-medium">Pet Bed</h4>
+<p class="text-[16px] font-medium">$39.99</p>
+</div>
+</div>
+
+<!--card four-->
+<div class="flex gap-4 bg-white border border-gray-200 w-44 md:w-56 lg:w-56 p-5 rounded-lg">
+  <div class="">
+<img src="./c1-assets/dog-cartoon.png" alt="" class="bg-white-one p-4 rounded-lg">
+</div>
+
+<div>
+  <div class="flex gap-3">
+  <div class="rating">
+  <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400 w-4" aria-label="1 star" checked="checked"/>
+</div>
+<div><p>4.5</p></div>
+</div>
+<h4 class="text-[20px] font-medium">Pet Bed</h4>
+<p class="text-[16px] font-medium">$39.99</p>
+</div>
+</div>
+
+<!--card five-->
+<div class="flex gap-4 bg-white border border-gray-200 w-44 md:w-56 lg:w-56 p-5 rounded-lg">
+  <div class="">
+<img src="./c1-assets/dog-cartoon.png" alt="" class="bg-white-one p-4 rounded-lg">
+</div>
+
+<div>
+  <div class="flex gap-3">
+  <div class="rating">
+  <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400 w-4" aria-label="1 star" checked="checked"/>
+</div>
+<div><p>4.5</p></div>
+</div>
+<h4 class="text-[20px] font-medium">Pet Bed</h4>
+<p class="text-[16px] font-medium">$39.99</p>
+</div>
+</div>
+
+<!--card six-->
+<div class="flex gap-4 bg-white border border-gray-200 w-44 md:w-56 lg:w-56 p-5 rounded-lg">
+  <div class="">
+<img src="./c1-assets/dog-cartoon.png" alt="" class="bg-white-one p-4 rounded-lg">
+</div>
+
+<div>
+  <div class="flex gap-3">
+  <div class="rating">
+  <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400 w-4" aria-label="1 star" checked="checked"/>
+</div>
+<div><p>4.5</p></div>
+</div>
+<h4 class="text-[20px] font-medium">Pet Bed</h4>
+<p class="text-[16px] font-medium">$39.99</p>
+</div>
+</div>
+
+<!--card seven-->
+<div class="flex gap-4 bg-white border border-gray-200 w-44 md:w-56 lg:w-56 p-5 rounded-lg">
+  <div class="">
+<img src="./c1-assets/dog-cartoon.png" alt="" class="bg-white-one p-4 rounded-lg">
+</div>
+
+<div>
+  <div class="flex gap-3">
+  <div class="rating">
+  <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400 w-4" aria-label="1 star" checked="checked"/>
+</div>
+<div><p>4.5</p></div>
+</div>
+<h4 class="text-[20px] font-medium">Pet Bed</h4>
+<p class="text-[16px] font-medium">$39.99</p>
+</div>
+</div>
+
+<!--card eight-->
+<div class="flex gap-4 bg-white border border-gray-200 w-44 md:w-56 lg:w-56 p-5 rounded-lg">
+  <div class="">
+<img src="./c1-assets/dog-cartoon.png" alt="" class="bg-white-one p-4 rounded-lg">
+</div>
+
+<div>
+  <div class="flex gap-3">
+  <div class="rating">
+  <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400 w-4" aria-label="1 star" checked="checked"/>
+</div>
+<div><p>4.5</p></div>
+</div>
+<h4 class="text-[20px] font-medium">Pet Bed</h4>
+<p class="text-[16px] font-medium">$39.99</p>
+</div>
+</div>
+
+<!--card nine-->
+<div class="flex gap-4 bg-white border border-gray-200 w-44 md:w-56 lg:w-56 p-5 rounded-lg">
+  <div class="">
+<img src="./c1-assets/dog-cartoon.png" alt="" class="bg-white-one p-4 rounded-lg">
+</div>
+
+<div>
+  <div class="flex gap-3">
+  <div class="rating">
+  <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400 w-4" aria-label="1 star" checked="checked"/>
+</div>
+<div><p>4.5</p></div>
+</div>
+<h4 class="text-[20px] font-medium">Pet Bed</h4>
+<p class="text-[16px] font-medium">$39.99</p>
+</div>
+</div>
+</div>
+</div>
+       </div>
+    </section>
+
+    <section class="section-three mb-20 w-[95%] md:w-[90%] lg:w-[88%] mx-auto">
+<h3 class="text-[36px] adlam-display mb-10">Everyday low Price</h3>
+
+<div class="flex flex-col md:flex-row lg:flex-row gap-10">
+  <!--Card one-->
+<div class="bg-gradient-to-r from-pink-200 to-blue-200
+w-[370px] md:w-3/5 lg:w-3/5 h-[380px] flex justify-start lg:items-center lg:justify-center rounded-lg">
+    <div class="pl-10 pt-10">
+      <p class="hidden lg:block">Under Price</p>
+      <h3 class="text-[22px] md:text-[26px] lg:text-[32px] adlam-display whitespace-nowrap">Pet Grooming Mitt</h3>
+      <p class="text-white adlam-display hidden lg:block">(Easy Hair Removal)</p>
+      <p class="adlam-display text-white lg:text-black text-[39px] md:text-[48px] lg:text-[56px]">$7.99</p>
+  </div>
+  <div class="flex-shrink-0 lg:flex-shrink w-60 lg:w-full -ml-20 lg:-ml-0 flex items-end md:items-center lg:items-center">
+    <img src="./c1-assets/cute-dog-mid.png"/>
+    </div>
+</div>
+
+<!--card two-->
+<div class="bg-gradient-to-r from-[#FFF9F4] to-[#F9DF8A]
+w-[370px] md:w-5/12 lg:w-5/12 h-[380px] flex justify-center rounded-lg">
+      <div class="pl-10 pt-10">
+      <h3 class="text-[22px] md:text-[26px] lg:text-[32px] adlam-display whitespace-nowrap">T-Shirt for Dogs</h3>
+      <p class="adlam-display adlam-display text-[39px] md:text-[48px] lg:text-[56px] text-[#FFDC26]">$7.99</p>
+    </div>
+  <div class="flex items-end flex-shrink-0 w-60 lg:w-[250px] -ml-20 lg:-ml-16">
+    <img src="./c1-assets/cute-pet-mid.png"/>
+    </div>
+</div>
+</div>
+    </section>
+
+    <section class="section-four w-[95%] md:w-[90%] lg:w-[88%] max-h-screen mx-6 lg:mx-auto relative -mb-60">
+<div class="hero bg-[#FFF9F4] p-10 md:p-0 lg:p-0">
+  <div class="hero-content flex-col lg:flex-row">
+    <img src="./c1-assets/cute-pet-mid.png"/>
+    <div>
+      <h1 class="text-4xl font-bold adlam-display">Get Pawsome News!</h1>
+      <p class="py-6">Exclusive training tips, ticks, product deals and more.</p>
+      <input type="text" placeholder="Enter email...."
+      class="input w-full mb-6"/>
+<button class="btn btn-secondary bg-yellow-one text-black border-0">Secondary</button>
+    </div>
+  </div>
+</div>
+    </section>
+  </main>
+
+  <!--footer section-->
+    <footer class="bg-yellow-two text-black p-10 w-[410px] lg:w-full md:w-full">
+  <div class="w-[95%] md:w-[90%] lg:w-[88%] mx-auto flex flex-col md:flex-row lg:flex-row items-start lg:items-end justify-between gap-10 pt-[320px] mb-10">
+    <div>
+  <div class="flex md:items-center lg:items-center gap-1">
+    <div class="mb-2">
+    <a class="font-normal lg:text-[26px] md:text-[26px]"><img src="./c1-assets/logo-footer.png" alt="">
+       </div>
+      <div>
+        <span>Browse<span class="text-yellow-one">4</span>Pets</span></a>
+      </div>
+  </div>
+  <p>Discover a world of treats, toys, and<br> essentials handpicked for your furry<br> friends</p>
+</div>
+
+    <div>
+    <a class="link link-hover"><p class="mb-2">Find a post</p></a>
+    <a class="link link-hover"><p class="mb-2">Breeds</p></a>
+    <a class="link link-hover"><p class="mb-2">Contact us</p></a>
+    </div>
+ 
+  <div>
+    <h6 class="text-[16px] font-medium">Follow Us</h6>
+    <div class="flex gap-2">
+    <a class="link link-hover"><i class="fa-brands fa-facebook"></i></a>
+    <a class="link link-hover"><i class="fa-brands fa-instagram"></i></a>
+    <a class="link link-hover"><i class="fa-brands fa-linkedin"></i></a>
+    <a class="link link-hover"><i class="fa-brands fa-youtube"></i></a>
+    </div>
+
+  </div>
+</footer>
+</body>
+</html>
